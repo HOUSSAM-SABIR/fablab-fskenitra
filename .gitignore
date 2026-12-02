@@ -1,0 +1,17 @@
+# Environnements virtuels
+env/
+venv/
+.venv/
+
+# Python / Django
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Secrets
+.env
+.env.local
+
+# Next.js
+node_modules/
+.next/
